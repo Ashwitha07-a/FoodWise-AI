@@ -1,0 +1,18 @@
+
+Dataset Name: Food Demand Forecasting
+
+Source: Kaggle
+
+Dataset Link:
+https://www.kaggle.com/datasets/kannanaikkal/food-demand-forecasting
+
+Files used:
+- train.csv
+- meal_info.csv
+- fulfilment_center_info.csv
+
+Note:
+The dataset contains food demand and order information.
+Surplus values in this project are estimates, not actual
+measured food waste.
+
